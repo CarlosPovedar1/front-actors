@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "app/actors/page.jsx", "app/crear/page.jsx", "app/page.jsx"  ],
+, "app/actors/page.jsx", "app/crear/actors/page.jsx", "app/page.jsx"  ],
   "exclude": ["node_modules"]
 }
